@@ -51,4 +51,8 @@ for(i in 1:5) {
 }
 
 
-
+predictors <- c("NDVI", "albedo", "Bareafrac",
+                "Bheight", "elevation", "waterfrac")
+  scaling_vars <- analysis(T_folds$splits[[i]])[,predictors]
+    minimums <- vapply(scaling_vars, min, numeric(1))
+    maximums <- vapply(scaling_vars, max, numeric(1))
