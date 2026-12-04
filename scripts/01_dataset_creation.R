@@ -20,39 +20,12 @@ T_UHI_predictor_frame <- Manhattan_UHI_1_ |> select(
   waterfrac
 )
 
+#here we can apply transformations
+T_UHI_predictor_frame <- T_UHI_predictor_frame |>
+  mutate(NDVI2 = NDVI^2,
+         albedo2 = albedo^2
+         )
+
+
 set.seed(54195)
 T_folds <- vfold_cv(T_UHI_predictor_frame, v=5)
-
-tdiffanal <- list()
-models <- list()
-predictions <- list()
-
-#cross validation loop
-for (i in 1:5) {
-  #model fitting
-  tdiffanal[[i]] <- analysis(T_folds$splits[[i]]) |> select(-Tdev)
-  models[[i]] <- lm(Tdiff ~ ., data = tdiffanal[[i]])
-  
-  #validation
-  assess <- assessment(T_folds$splits[[i]])
-  predictions[[i]] <- predict(models[[i]], newdata = assess)
-}
-#cross validation adjusted R^2 and RMSE
-fit_results <- data.frame(
-  fold = 1:5,
-  adj_r_sq = NA_real_,
-  avg_abs_err = NA_real_
-)
-
-for(i in 1:5) {
-  fit_results$fold[i]=i
-  fit_results$adj_r_sq[i] = summary(models[[i]])$adj.r.squared
-  fit_results$avg_abs_err[i] = mean(abs(predictions[[i]] - assess$Tdiff))
-}
-
-
-predictors <- c("NDVI", "albedo", "Bareafrac",
-                "Bheight", "elevation", "waterfrac")
-  scaling_vars <- analysis(T_folds$splits[[i]])[,predictors]
-    minimums <- vapply(scaling_vars, min, numeric(1))
-    maximums <- vapply(scaling_vars, max, numeric(1))

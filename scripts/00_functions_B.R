@@ -28,4 +28,88 @@ resultant_predictor_values <- list()
   
   return(resultant_predictor_values)
 }
-#Relative average absolute error. it is adjusted by dividing by the standard deviation of the set so that it is comparable across different scales.
+
+#model fitting loop using cross validation
+model_fit <- function(folds, response, predictors) {
+  scaled_predictor_frame <- scale_predictors(folds, predictors)
+
+  models <- list()
+  predictions <- list()
+  assess <- list()
+  model_data_frame <- list()
+
+  
+for (i in 1:5) {
+  model_data_frame[[i]] <- data.frame( 
+    diff_dev = analysis(folds$splits[[i]])[[response]],  
+    scaled_predictor_frame[[i]]$analysis
+    )
+}
+
+#cross validation loop
+for (i in 1:5) {
+  #model fitting
+  models[[i]] <- lm(diff_dev ~ ., data = model_data_frame[[i]])
+  
+  #validation
+  assess[[i]] <- data.frame(
+    diff_dev = assessment(folds$splits[[i]])[[response]],
+    scaled_predictor_frame[[i]]$assessment
+  )
+
+  predictions[[i]] <- predict(models[[i]], newdata = assess[[i]])
+}
+
+#cross validation adjusted R^2 and a3e
+fit_results <- data.frame(
+  fold = 1:5,
+  adj_r_sq = NA_real_,
+  avg_abs_err = NA_real_,
+  relative_avg_abs_err = NA_real_
+)
+
+for(i in 1:5) {
+  fit_results$fold[i]=i
+  fit_results$adj_r_sq[i] = summary(models[[i]])$adj.r.squared
+  fit_results$avg_abs_err[i] = mean(abs(predictions[[i]] - assess[[i]]$diff_dev))
+  #Relative average absolute error. it is adjusted by dividing by the standard deviation of the set so that it is comparable across different scales.
+  fit_results$relative_avg_abs_err[i] = mean(abs(predictions[[i]] - assess[[i]]$diff_dev)) / sd(model_data_frame[[i]]$diff_dev)
+}
+
+return(list(models = models, predictions = predictions, assess = assess, model_data_frame = model_data_frame, fit_results = fit_results))
+}
+
+#this function plots residuals vs fitted and qq plots
+plot_diagnostics <- function(results, response_name) {
+  
+  for( i in seq_along(results$models)) {
+    plot(fitted(results$models[[i]]), residuals(results$models[[i]]), 
+         main = paste(response_name, "- fold", i, "- residuals vs fitted"))
+    qqnorm(residuals(results$models[[i]]), 
+           main = paste(response_name, "- fold", i, "- Q-Q plot"))
+    qqline(residuals(results$models[[i]]))
+    
+  }
+
+}
+
+# Inspect the largest training residuals alongside their scaled predictors.
+inspect_residuals <- function(results, predictors, fold = 2, n = 10) {
+  model <- results$models[[fold]]
+  model_frame <- results$model_data_frame[[fold]]
+
+  residual_check <- data.frame(
+    fold = fold,
+    fold_row = seq_len(nrow(model_frame)),
+    observed_response = model_frame$diff_dev,
+    fitted_values = fitted(model),
+    residuals = residuals(model),
+    model_frame[, predictors, drop = FALSE]
+  )
+
+  residual_check <- residual_check[
+    order(abs(residual_check$residuals), decreasing = TRUE), , drop = FALSE
+  ]
+
+  return(head(residual_check, n))
+}

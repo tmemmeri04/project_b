@@ -1,0 +1,91 @@
+PROJECT B HANDOFF - 2026-12-03
+
+Workspace: C:\Users\terra\project_b. Manhattan urban heat island R coursework.
+User wants to continue model selection after completing initial diagnostics.
+
+WORKING STYLE
+- User authors most R code. Explain/review; edit analysis code when requested.
+- Move faster: give complete, bounded steps with their purpose, not one-line quizzes.
+- Preserve ALL user comments and uncommitted edits. User just requested comment
+  restoration twice. Check saved files and unsaved RStudio buffers before edits;
+  never overwrite them wholesale or assume an editor buffer matches disk.
+- Python commands MUST use:
+  C:\Users\terra\AppData\Local\Python\pythoncore-3.14-64\python.exe
+- Rscript is C:\Program Files\R\R-4.6.1\bin\Rscript.exe.
+
+ASSIGNMENT / DATA
+- data/Project_enveng264_Fall2026.pdf: compare Tdiff vs Tdev, then use the chosen
+  difference/deviation form to compare RH vs dewpoint. Select predictors.
+- Predictor transformations allowed; response transformations NOT allowed.
+- Scaling suggested for coefficient comparison. Train/validation split recommended;
+  CV is optional. Current user has continued with working five-fold CV.
+- data/Manhattan_UHI (1).csv: 160 observations. Six predictors: NDVI, albedo,
+  Bareafrac, Bheight, elevation, waterfrac.
+
+SAVED CODE / RUN ORDER
+1. scripts/00_functions_B.R: function definitions.
+   scale_predictors(folds, predictors): analysis min/max applied to both sets.
+   Returns per-fold $analysis and $assessment predictor frames.
+   model_fit(folds, response, predictors): one response per call, internal column
+   diff_dev. Returns $models, $predictions, $assess, $model_data_frame, $fit_results.
+   plot_diagnostics(results, response_name): residual-vs-fitted and normal Q-Q
+   plots for each fold, labeled; ten plots per response.
+   NEW inspect_residuals(results, predictors, fold = 1, n = 10): largest absolute
+   TRAINING residuals with observed/fitted values, signed residuals, and scaled
+   predictors. fold_row is the position within that fold's analysis data, NOT CSV ID.
+2. scripts/01_dataset_creation.R: read/select data, seed 54195, T_folds (five folds).
+3. scripts/02_regression_modeling.R: predictors; Tdiff_results and Tdev_results;
+   fit_summary (metric row names, diff/dev columns); diagnostic plots; correlation
+   calls; Tdiff_residual_check and Tdev_residual_check via the new helper.
+
+VERIFIED FINDINGS / LIMITS
+- Fold matching fixed. Each fold: 128 training, 32 held-out observations.
+- adj_r_sq is TRAINING adjusted R-squared; error columns assess held-out data.
+- relative_avg_abs_err = held-out MAE / analysis-response SD.
+- Scaling preserves predictions and scores. Tdiff mean relative MAE 0.684, fold SD
+  0.157; Tdev 0.673, SD 0.134. Small advantage, no final response chosen.
+- Both model_fit calls reproduce earlier scores. Earlier complete script run passed.
+  New residual helper independently tested for both responses: ten sorted rows,
+  correct observed/fitted/residual and predictor alignment. Latest full workbench
+  including all plots/restored correlation calls was not rerun after final edits.
+- Functions for scaling/fitting still assume five folds; no zero-range guard.
+  Current checked folds have finite scaling outputs. Returning scaling limits was
+  explicitly agreed optional and skipped.
+- CV currently uses ALL 160 rows. Separate final holdout has NOT been reserved;
+  archived 112/48 split is unused. Decide on final assessment design before selection.
+
+DIAGNOSTICS SO FAR
+- Possible greater residual spread at high fitted values; sparse low fitted values
+  limit comparison. No unmistakable curvature in reproduced Tdiff fold 1 plot.
+- User supplied Tdiff fold 5 Q-Q screenshot: mostly close to line, modest tail
+  departures, possible mild negative asymmetry. Do NOT overstate skew/non-normality.
+  User reports similar patterns for Tdiff/Tdev. Folds overlap, not independent evidence.
+- Fold 1 predictor correlations moderate: Bheight/albedo -0.512,
+  elevation/waterfrac -0.481, NDVI/elevation 0.419, NDVI/Bareafrac -0.402.
+  No obvious severe pairwise redundancy; no automatic variable removal.
+- Initial seven largest Tdiff residuals: fold rows 68,33,67,5,127,74,21.
+  Five were in lowest NDVI quartile; NDVI median 0.075 vs full-fold 0.178.
+  Both positive/negative errors: exploratory clue about low vegetation, not evidence
+  for a particular transformation or removing rows. Keep observations.
+
+NEXT / STOPPING POINT
+- Initial predictor/residual inspection is sufficiently complete. User wants to
+  MOVE ON, not inspect every fold/row or build more helpers indefinitely.
+- New top-ten tables for both responses are saved/available; user can inspect them.
+- Next substantial task: choose a small number of physically sensible predictor
+  combinations/transformations, compare with the same folds, then choose temperature
+  response/specification and proceed to RH/dewpoint. No transformations/candidates
+  beyond the six-predictor baseline have yet been selected.
+- FUNCTION_PROGRESS.md is the main checklist. Plot diagnostics are marked complete;
+  section 5 still needs updating to reflect completed inspection and the new helper.
+- No commits made. Existing dirty .Rproj/scripts/checklist belong to user. tmp/
+  contains this handoff and an assistant-generated residual plot.
+
+COMMENT RECOVERY
+- Recovered comments using RStudio buffer/history and VS Code history; restored
+  model fitting/scoring comments in 00 and #check cross correlations plus its calls,
+  and # Attach the matching predictor values in 02. Three introductory 02 comments
+  remained present. Preserve current comment wording.
+- RStudio buffers are under .Rproj.user/B6E1F4C8/sources/session-f63a7e8e/;
+  global console history: C:\Users\terra\AppData\Local\RStudio\history_database.
+  These are recovery sources only; don't edit internal editor state files.
