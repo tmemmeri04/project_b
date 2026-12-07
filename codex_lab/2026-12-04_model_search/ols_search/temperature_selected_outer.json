@@ -1,0 +1,212 @@
+[
+  {
+    "outer_fold": 1,
+    "state": [
+      4,
+      5,
+      2,
+      0,
+      1,
+      6,
+      32
+    ],
+    "inner_rMAE": 0.6105632625900522,
+    "evaluated": 3606,
+    "features": [
+      "log_NDVI",
+      "albedo",
+      "albedo2",
+      "sqrt_Bareafrac",
+      "elevation",
+      "sqrt_waterfrac",
+      "waterfrac",
+      "albedo__X__sqrt_waterfrac"
+    ],
+    "coefficients": {
+      "Tdiff": {
+        "Intercept": -0.12911973257732481,
+        "log_NDVI": -0.2211054891431423,
+        "albedo": 17.332107102146814,
+        "albedo2": -80.25421703511586,
+        "sqrt_Bareafrac": -0.6313002597161603,
+        "elevation": -0.033004901810034785,
+        "sqrt_waterfrac": -2.6534524063838316,
+        "waterfrac": 1.0907551482504592,
+        "albedo__X__sqrt_waterfrac": 9.665248149510992
+      },
+      "Tdev": {
+        "Intercept": -0.035846558147946336,
+        "log_NDVI": -0.23329503642301339,
+        "albedo": 15.306887269704166,
+        "albedo2": -78.38168903140559,
+        "sqrt_Bareafrac": -0.5515412523003261,
+        "elevation": -0.030431387918533018,
+        "sqrt_waterfrac": -2.612348609775597,
+        "waterfrac": 1.1441428000628624,
+        "albedo__X__sqrt_waterfrac": 10.14357571310355
+      }
+    }
+  },
+  {
+    "outer_fold": 2,
+    "state": [
+      6,
+      0,
+      5,
+      0,
+      2,
+      4,
+      0
+    ],
+    "inner_rMAE": 0.6142966925968538,
+    "evaluated": 1448,
+    "features": [
+      "NDVI",
+      "NDVI2",
+      "NDVI3",
+      "Bareafrac",
+      "Bareafrac2",
+      "sqrt_elevation",
+      "asinh10_waterfrac"
+    ],
+    "coefficients": {
+      "Tdiff": {
+        "Intercept": 0.8074362482082001,
+        "NDVI": 6.295312074954191,
+        "NDVI2": -17.568293186156485,
+        "NDVI3": 12.585761684795994,
+        "Bareafrac": -1.606998374704831,
+        "Bareafrac2": 1.2875717633829145,
+        "sqrt_elevation": -0.2514217809398186,
+        "asinh10_waterfrac": -0.30148615713947213
+      },
+      "Tdev": {
+        "Intercept": 0.7958928747196676,
+        "NDVI": 5.136826599969232,
+        "NDVI2": -14.514076522643979,
+        "NDVI3": 10.36309933187821,
+        "Bareafrac": -1.9594452611415123,
+        "Bareafrac2": 1.896076246376323,
+        "sqrt_elevation": -0.22521545384981245,
+        "asinh10_waterfrac": -0.2510313244237514
+      }
+    }
+  },
+  {
+    "outer_fold": 3,
+    "state": [
+      0,
+      0,
+      0,
+      0,
+      5,
+      6,
+      0
+    ],
+    "inner_rMAE": 0.6238823016933202,
+    "evaluated": 2550,
+    "features": [
+      "elevation",
+      "elevation2",
+      "sqrt_waterfrac",
+      "waterfrac"
+    ],
+    "coefficients": {
+      "Tdiff": {
+        "Intercept": 0.5970780660335556,
+        "elevation": -0.04248104875930587,
+        "elevation2": 0.0002204013333997662,
+        "sqrt_waterfrac": -1.2592163483201693,
+        "waterfrac": 0.7098205919286396
+      },
+      "Tdev": {
+        "Intercept": 0.40831496377452087,
+        "elevation": -0.021002166395930395,
+        "elevation2": -0.0002768542809926,
+        "sqrt_waterfrac": -1.099540812677746,
+        "waterfrac": 0.911771484929106
+      }
+    }
+  },
+  {
+    "outer_fold": 4,
+    "state": [
+      4,
+      0,
+      5,
+      0,
+      4,
+      7,
+      0
+    ],
+    "inner_rMAE": 0.6429445651473349,
+    "evaluated": 1833,
+    "features": [
+      "log_NDVI",
+      "Bareafrac",
+      "Bareafrac2",
+      "asinh_elevation",
+      "water_present",
+      "sqrt_waterfrac"
+    ],
+    "coefficients": {
+      "Tdiff": {
+        "Intercept": 0.9877341411449893,
+        "log_NDVI": -0.3628300936866066,
+        "Bareafrac": -1.973537917227475,
+        "Bareafrac2": 1.8898298160152924,
+        "asinh_elevation": -0.3002456675223694,
+        "water_present": 0.22186373510347393,
+        "sqrt_waterfrac": -1.2909662223915426
+      },
+      "Tdev": {
+        "Intercept": 0.8364163624797695,
+        "log_NDVI": -0.33303956795939155,
+        "Bareafrac": -2.2403537396182376,
+        "Bareafrac2": 2.3602334738550232,
+        "asinh_elevation": -0.25652258667654043,
+        "water_present": 0.20219046898589094,
+        "sqrt_waterfrac": -1.0469900527946314
+      }
+    }
+  },
+  {
+    "outer_fold": 5,
+    "state": [
+      3,
+      0,
+      5,
+      0,
+      1,
+      4,
+      0
+    ],
+    "inner_rMAE": 0.6084465628089522,
+    "evaluated": 1375,
+    "features": [
+      "sqrt_NDVI",
+      "Bareafrac",
+      "Bareafrac2",
+      "elevation",
+      "asinh10_waterfrac"
+    ],
+    "coefficients": {
+      "Tdiff": {
+        "Intercept": 1.4825590740177284,
+        "sqrt_NDVI": -0.7088477443375159,
+        "Bareafrac": -2.5294577605969555,
+        "Bareafrac2": 2.3724168809202615,
+        "elevation": -0.03392589804100232,
+        "asinh10_waterfrac": -0.24918283342499187
+      },
+      "Tdev": {
+        "Intercept": 1.3653077650040837,
+        "sqrt_NDVI": -0.6719741607644858,
+        "Bareafrac": -2.7812711685845155,
+        "Bareafrac2": 2.8108644630803425,
+        "elevation": -0.030219123986664258,
+        "asinh10_waterfrac": -0.19510083970561864
+      }
+    }
+  }
+]

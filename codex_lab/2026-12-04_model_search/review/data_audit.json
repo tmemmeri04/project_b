@@ -1,0 +1,43 @@
+{
+  "n_rows": 160,
+  "missing_predictors": 0,
+  "nonfinite_predictors": 0,
+  "duplicate_predictor_rows": 0,
+  "duplicate_coordinates": 0,
+  "min_nearest_coordinate_degrees": 0.000761577310585549,
+  "correlation_Tdiff_Tdev": 0.9778617260459707,
+  "zero_counts": {
+    "NDVI": 0,
+    "albedo": 0,
+    "Bareafrac": 5,
+    "Bheight": 5,
+    "elevation": 0,
+    "waterfrac": 89
+  },
+  "ranges": {
+    "NDVI": [
+      0.1289,
+      0.9103
+    ],
+    "albedo": [
+      0.0607,
+      0.2047
+    ],
+    "Bareafrac": [
+      0.0,
+      0.8877
+    ],
+    "Bheight": [
+      0.0,
+      131.2194
+    ],
+    "elevation": [
+      0.2113,
+      38.775
+    ],
+    "waterfrac": [
+      0.0,
+      0.7007
+    ]
+  }
+}

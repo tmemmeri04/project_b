@@ -1,0 +1,25 @@
+Report figures, in order, generated with original five-fold seed 54195.
+Selected temperature specification: NDVI, NDVI2, albedo, rootBareafrac, elevation, rootwaterfrac.
+Selected humidity specification (trial 30): NDVI2, rootalbedo, elevation, waterfrac2.
+Raw means untransformed surface predictors; training-based scaling is still applied.
+Figures 1-2: five individual fold scores, means, and mean +/-1 SD whiskers across folds.
+Whiskers describe fold-to-fold variation, not confidence intervals; adjusted R2 is training fit.
+Figures 3-4 and 6-7: combined validation predictions, one per observation.
+Figure 3: approximate pointwise 95% prediction intervals from predict.lm(interval = 'prediction').
+Intervals use each observation's training-fold model and scaled validation predictors.
+Prediction intervals assume independent, normally distributed errors with constant variance and a correct mean model.
+They include residual variation and coefficient uncertainty conditional on the chosen formula; model selection uncertainty is excluded.
+Tdev and DPdev are dimensionless averages of standardized daily deviations.
+Figure 5: training residuals, all five folds per output; folds overlap.
+Figure 8: validation minus training coefficient per fold; black diamonds show mean signed differences.
+Companion table: mean and sample SD of paired coefficient differences across five folds.
+For each coefficient, z_i = (validation estimate_i - mean training estimate) / SD(training estimates).
+Training mean and sample SD are calculated across five folds; the table reports mean(z_i).
+Undefined z-scores from zero training SD are recorded as NA. These descriptive scores are not significance tests.
+Each validation model is a separate diagnostic fit using the same training-fold scaling; these fits do not produce the validation prediction scores.
+Distances from zero show disagreement, while variation across fold points reveals instability hidden by signed averages.
+Figure 9: both residual sets use predictions from the training model.
+Figure 11: DPdev trial 21 (5 predictors) validation residuals versus predictors.
+Figure 10: Pearson correlations among selected transformed predictors using all 160 observations.
+Correlation is descriptive; high correlation can complicate interpretation of individual coefficients.
+These figures supplement the text and tables; captions should explain the findings.

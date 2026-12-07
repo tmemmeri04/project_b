@@ -22,10 +22,41 @@ T_UHI_predictor_frame <- Manhattan_UHI_1_ |> select(
 
 #here we can apply transformations
 T_UHI_predictor_frame <- T_UHI_predictor_frame |>
-  mutate(NDVI2 = NDVI^2,
-         albedo2 = albedo^2
+  mutate(
+    NDVI2 = NDVI^2,
+    rootwaterfrac = sqrt(waterfrac),
+    rootBareafrac = sqrt(Bareafrac)
          )
 
 
 set.seed(54195)
 T_folds <- vfold_cv(T_UHI_predictor_frame, v=5)
+
+
+
+#predictor frame for humidity, this isn't really necessary but its clean since i already labeled everything with 'T'
+H_UHI_predictor_frame <- Manhattan_UHI_1_ |> select(
+  RHdev,
+  DPdev,
+  NDVI,
+  albedo,
+  Bareafrac,
+  Bheight,
+  elevation,
+  waterfrac
+)
+
+#here we can apply transformations
+H_UHI_predictor_frame <- H_UHI_predictor_frame |>
+  mutate(
+    NDVI2 = NDVI^2,
+    NDVI3 = NDVI^3,
+    rootalbedo = sqrt(albedo),
+    waterfrac2 = waterfrac^2,
+    waterfrac3 = waterfrac^3,
+    rootBareafrac = sqrt(Bareafrac)
+  )
+
+
+set.seed(54195)
+H_folds <- vfold_cv(H_UHI_predictor_frame, v=5)

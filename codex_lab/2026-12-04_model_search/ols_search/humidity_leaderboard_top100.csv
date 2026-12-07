@@ -1,0 +1,101 @@
+rMAE_pair,penalized_objective,n_terms,features
+0.6447528719479251,0.6485028719479251,5,NDVI2 + albedo + albedo2 + elevation + waterfrac2
+0.6450934786645539,0.6495934786645539,6,NDVI + NDVI2 + albedo + albedo2 + elevation + waterfrac2
+0.6459034476599692,0.6496534476599692,5,NDVI2 + albedo + albedo2 + sqrt_elevation + waterfrac2
+0.645938575742335,0.650438575742335,6,NDVI + NDVI2 + albedo + albedo2 + sqrt_elevation + waterfrac2
+0.6484725534865224,0.6514725534865224,4,NDVI2 + albedo + elevation + waterfrac2
+0.64858008270255,0.65233008270255,5,NDVI2 + albedo + albedo2 + log1p_elevation + waterfrac2
+0.648776805554939,0.652526805554939,5,NDVI + NDVI2 + albedo + elevation + waterfrac2
+0.6495873681837538,0.6525873681837538,4,NDVI2 + sqrt_albedo + elevation + waterfrac2
+0.649114345644996,0.6528643456449961,5,NDVI2 + albedo + albedo2 + asinh_elevation + waterfrac2
+0.6485076024406149,0.6530076024406148,6,NDVI + NDVI2 + albedo + albedo2 + log1p_elevation + waterfrac2
+0.6502103902555614,0.6532103902555614,4,NDVI2 + albedo + sqrt_elevation + waterfrac2
+0.6499499917393029,0.6536999917393029,5,NDVI + NDVI2 + sqrt_albedo + elevation + waterfrac2
+0.6493980645885549,0.6538980645885548,6,NDVI + NDVI2 + albedo + albedo2 + asinh_elevation + waterfrac2
+0.6510215050234596,0.6540215050234596,4,NDVI2 + log_albedo + elevation + waterfrac2
+0.6505027041060621,0.6542527041060622,5,NDVI + albedo + albedo2 + elevation + waterfrac2
+0.6497764794666067,0.6542764794666066,6,NDVI2 + albedo + albedo2 + sqrt_Bheight + elevation + waterfrac2
+0.6506446215254968,0.6543946215254969,5,NDVI + albedo + albedo2 + sqrt_elevation + waterfrac2
+0.6499420190201782,0.6544420190201782,6,NDVI2 + albedo + albedo2 + log1p_Bareafrac + elevation + waterfrac2
+0.6515452955860495,0.6545452955860495,4,NDVI2 + sqrt_albedo + sqrt_elevation + waterfrac2
+0.651115056750346,0.654865056750346,5,NDVI + NDVI2 + log_albedo + elevation + waterfrac2
+0.6504370116308463,0.6549370116308463,6,NDVI2 + albedo + albedo2 + sqrt_Bareafrac + elevation + waterfrac2
+0.6507538674618368,0.6552538674618368,6,NDVI2 + albedo + albedo2 + Bareafrac + elevation + waterfrac2
+0.6510179755129053,0.6555179755129052,6,NDVI2 + albedo + albedo2 + Bheight + elevation + waterfrac2
+0.6513127109178939,0.6558127109178938,6,NDVI2 + albedo + albedo2 + sqrt_Bheight + sqrt_elevation + waterfrac2
+0.6513348171585618,0.6558348171585617,6,NDVI2 + albedo + albedo2 + log1p_Bareafrac + sqrt_elevation + waterfrac2
+0.6514415014741679,0.6559415014741679,6,NDVI2 + albedo + albedo2 + sqrt_Bareafrac + sqrt_elevation + waterfrac2
+0.6531489861751141,0.6561489861751141,4,NDVI2 + log_albedo + sqrt_elevation + waterfrac2
+0.6532202183932334,0.6562202183932334,4,NDVI2 + albedo + log1p_elevation + waterfrac2
+0.6525219339437938,0.6562719339437938,5,NDVI + albedo + albedo2 + log1p_elevation + waterfrac2
+0.6519048338110538,0.6564048338110537,6,NDVI2 + albedo + albedo2 + Bheight + sqrt_elevation + waterfrac2
+0.6527138658406276,0.6564638658406277,5,NDVI2 + albedo + Bheight + elevation + waterfrac2
+0.652412867226934,0.656912867226934,6,NDVI2 + albedo + albedo2 + Bareafrac + sqrt_elevation + waterfrac2
+0.6539135647866102,0.6569135647866102,4,NDVI2 + albedo + asinh_elevation + waterfrac2
+0.654022719054022,0.657022719054022,4,NDVI2 + inverse_albedo + elevation + waterfrac2
+0.6533126149381474,0.6570626149381474,5,NDVI2 + albedo + log1p_Bareafrac + elevation + waterfrac2
+0.6535629674222663,0.6573129674222663,5,NDVI + NDVI2 + inverse_albedo + elevation + waterfrac2
+0.6520933668612479,0.6573433668612478,7,NDVI + NDVI2 + albedo + albedo2 + log1p_Bareafrac + elevation + waterfrac2
+0.6536194993999344,0.6573694993999344,5,NDVI + albedo + albedo2 + asinh_elevation + waterfrac2
+0.65214377295104,0.65739377295104,7,NDVI + NDVI2 + albedo + albedo2 + Bareafrac + elevation + waterfrac2
+0.6522484989942647,0.6574984989942647,7,NDVI + NDVI2 + albedo + albedo2 + sqrt_Bheight + elevation + waterfrac2
+0.6537499405103853,0.6574999405103853,5,NDVI2 + sqrt_albedo + Bheight + elevation + waterfrac2
+0.6553078830976398,0.6575578830976397,3,NDVI2 + elevation + waterfrac2
+0.6538120202796097,0.6575620202796097,5,NDVI2 + albedo + Bareafrac + elevation + waterfrac2
+0.6523879747646367,0.6576379747646367,7,NDVI + NDVI2 + albedo + albedo2 + Bheight + elevation + waterfrac2
+0.6547851332752243,0.6577851332752243,4,NDVI2 + sqrt_albedo + log1p_elevation + waterfrac2
+0.6541228557216001,0.6578728557216001,5,NDVI2 + albedo + sqrt_Bareafrac + elevation + waterfrac2
+0.6541388611068764,0.6578888611068764,5,NDVI2 + albedo + sqrt_Bheight + elevation + waterfrac2
+0.6530659470661098,0.6583159470661097,7,NDVI + NDVI2 + albedo + albedo2 + sqrt_Bareafrac + elevation + waterfrac2
+0.6546282255027509,0.6583782255027509,5,NDVI2 + sqrt_albedo + log1p_Bareafrac + elevation + waterfrac2
+0.6554091450935354,0.6584091450935354,4,NDVI2 + sqrt_albedo + asinh_elevation + waterfrac2
+0.6540207600060063,0.6585207600060062,6,NDVI2 + albedo + albedo2 + sqrt_Bheight + log1p_elevation + waterfrac2
+0.6541330591090335,0.6586330591090335,6,NDVI2 + albedo + albedo2 + Bheight + log1p_elevation + waterfrac2
+0.6548919008402492,0.6586419008402492,5,NDVI2 + sqrt_albedo + sqrt_Bheight + elevation + waterfrac2
+0.6541877047269025,0.6586877047269024,6,NDVI2 + albedo + albedo2 + sqrt_Bareafrac + log1p_elevation + waterfrac2
+0.654240591191219,0.658740591191219,6,NDVI2 + albedo + albedo2 + log1p_Bareafrac + log1p_elevation + waterfrac2
+0.6558211643153458,0.6588211643153458,4,NDVI + albedo + elevation + waterfrac2
+0.655104070741577,0.658854070741577,5,NDVI2 + sqrt_albedo + Bareafrac + elevation + waterfrac2
+0.6544432798460902,0.6589432798460901,6,NDVI2 + albedo + albedo2 + elevation + elevation2 + waterfrac2
+0.6552554562363438,0.6590054562363439,5,NDVI2 + log_albedo + Bheight + elevation + waterfrac2
+0.654514835665704,0.659014835665704,6,NDVI2 + albedo + albedo2 + sqrt_Bheight + asinh_elevation + waterfrac2
+0.6553360612949306,0.6590860612949306,5,NDVI2 + sqrt_albedo + sqrt_Bareafrac + elevation + waterfrac2
+0.6569054403959713,0.6591554403959713,3,NDVI2 + sqrt_elevation + waterfrac2
+0.654820475281635,0.659320475281635,6,NDVI2 + albedo + albedo2 + Bheight + asinh_elevation + waterfrac2
+0.6548313633024305,0.6593313633024305,6,NDVI2 + albedo + albedo2 + log1p_Bareafrac + asinh_elevation + waterfrac2
+0.6563317072261182,0.6593317072261182,4,NDVI2 + inverse_albedo + sqrt_elevation + waterfrac2
+0.6548585887374185,0.6593585887374185,6,NDVI2 + albedo + albedo2 + sqrt_Bareafrac + asinh_elevation + waterfrac2
+0.6557574964501693,0.6595074964501694,5,NDVI2 + log_albedo + sqrt_Bheight + elevation + waterfrac2
+0.6550853155676741,0.6595853155676741,6,NDVI2 + albedo + albedo2 + Bareafrac + log1p_elevation + waterfrac2
+0.6566262509400763,0.6596262509400763,4,NDVI2 + log_albedo + log1p_elevation + waterfrac2
+0.6559304939349586,0.6596804939349586,5,sqrt_NDVI + albedo + albedo2 + elevation + waterfrac2
+0.656846304106421,0.659846304106421,4,NDVI + sqrt_albedo + elevation + waterfrac2
+0.6561065041794485,0.6598565041794485,5,sqrt_NDVI + albedo + albedo2 + sqrt_elevation + waterfrac2
+0.6562606056106259,0.660010605610626,5,NDVI2 + log_albedo + log1p_Bareafrac + elevation + waterfrac2
+0.655629305890532,0.660129305890532,6,NDVI2 + albedo + albedo2 + Bareafrac + asinh_elevation + waterfrac2
+0.6556637367338111,0.660163736733811,6,NDVI2 + albedo + albedo2 + log1p_Bheight + elevation + waterfrac2
+0.6573224594667437,0.6603224594667437,4,NDVI2 + log_albedo + asinh_elevation + waterfrac2
+0.6566455029078672,0.6603955029078672,5,NDVI2 + log_albedo + Bareafrac + elevation + waterfrac2
+0.6567155930140502,0.6604655930140503,5,NDVI2 + log_albedo + sqrt_Bareafrac + elevation + waterfrac2
+0.6561925325016598,0.6606925325016597,6,NDVI + albedo + albedo2 + sqrt_Bheight + elevation + waterfrac2
+0.6562387749708966,0.6607387749708965,6,NDVI2 + albedo + albedo2 + Bareafrac2 + elevation + waterfrac2
+0.6577525234272796,0.6607525234272796,4,NDVI + NDVI2 + elevation + waterfrac2
+0.6577670671653844,0.6607670671653844,4,NDVI + log_albedo + elevation + waterfrac2
+0.6579286599567542,0.6609286599567542,4,NDVI2 + sqrt_Bheight + elevation + waterfrac2
+0.6573653790038676,0.6611153790038676,5,NDVI2 + inverse_albedo + sqrt_Bheight + elevation + waterfrac2
+0.6568168189627853,0.6613168189627853,6,NDVI + albedo + albedo2 + Bheight + elevation + waterfrac2
+0.6568931246911804,0.6613931246911804,6,NDVI2 + albedo + albedo2 + asinh_Bheight + elevation + waterfrac2
+0.6592356510398188,0.6614856510398188,3,NDVI + elevation + waterfrac2
+0.6570431870083685,0.6615431870083684,6,NDVI + albedo + albedo2 + log1p_Bareafrac + elevation + waterfrac2
+0.65704484372115,0.66154484372115,6,NDVI + albedo + albedo2 + sqrt_Bareafrac + elevation + waterfrac2
+0.65718467667699,0.6616846766769899,6,NDVI2 + albedo + albedo2 + log1p_Bheight + sqrt_elevation + waterfrac2
+0.6564978073403089,0.6617478073403089,7,NDVI + NDVI2 + albedo + albedo2 + elevation + elevation2 + waterfrac2
+0.6566857857347423,0.6619357857347423,7,NDVI2 + albedo + albedo2 + Bareafrac + Bheight + elevation + waterfrac2
+0.6567050118322666,0.6619550118322666,7,NDVI2 + albedo + albedo2 + log1p_Bareafrac + Bheight + elevation + waterfrac2
+0.6574963082469406,0.6619963082469406,6,NDVI + albedo + albedo2 + Bareafrac + elevation + waterfrac2
+0.6590174754344831,0.6620174754344831,4,NDVI2 + elevation + elevation2 + waterfrac2
+0.6590891257867605,0.6620891257867605,4,NDVI2 + Bheight + elevation + waterfrac2
+0.6569595045370356,0.6622095045370355,7,NDVI + NDVI2 + albedo + albedo2 + Bareafrac2 + elevation + waterfrac2
+0.6584871672349805,0.6622371672349805,5,NDVI2 + inverse_albedo + Bheight + elevation + waterfrac2
+0.6571089397755807,0.6623589397755807,7,NDVI2 + albedo + albedo2 + log1p_Bareafrac + sqrt_Bheight + elevation + waterfrac2
+0.6579259945468185,0.6624259945468185,6,NDVI2 + albedo + albedo2 + Bareafrac2 + sqrt_elevation + waterfrac2

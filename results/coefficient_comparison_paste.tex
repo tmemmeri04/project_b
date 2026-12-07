@@ -1,0 +1,46 @@
+% Source: results/plots/figure_08_coefficient_table.csv; no extra packages required.
+\begingroup
+\small
+\setlength{\tabcolsep}{2pt}
+
+\begin{table}[htbp]
+\centering
+\caption{Tdev coefficient comparison across five folds.}
+\label{tab:tdev-coefficient-comparison}
+\begin{tabular}{@{}p{.34\linewidth}p{.20\linewidth}p{.23\linewidth}p{.18\linewidth}@{}}
+\hline
+Term & Mean difference & SD of differences & Mean z-score \\
+\hline
+$\mathrm{Intercept}$ & -0.099 & 0.426 & -1.235 \\
+$\mathrm{NDVI}$ & 0.434 & 2.858 & 1.342 \\
+$\mathrm{NDVI}^{2}$ & -0.759 & 4.086 & -2.206 \\
+$\mathrm{albedo}$ & 0.023 & 0.142 & 0.379 \\
+$\sqrt{\mathrm{building\ fraction}}$ & 0.031 & 0.202 & 0.508 \\
+$\mathrm{elevation}$ & 0.099 & 0.426 & 0.827 \\
+$\sqrt{\mathrm{water\ fraction}}$ & 0.080 & 0.188 & 1.367 \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{DPdev coefficient comparison across five folds.}
+\label{tab:dpdev-coefficient-comparison}
+\begin{tabular}{@{}p{.34\linewidth}p{.20\linewidth}p{.23\linewidth}p{.18\linewidth}@{}}
+\hline
+Term & Mean difference & SD of differences & Mean z-score \\
+\hline
+$\mathrm{Intercept}$ & 0.030 & 0.323 & 0.422 \\
+$\mathrm{NDVI}^{2}$ & 0.485 & 0.668 & 5.102 \\
+$\sqrt{\mathrm{albedo}}$ & 0.026 & 0.279 & 0.417 \\
+$\mathrm{elevation}$ & -0.249 & 0.609 & -1.706 \\
+$(\mathrm{water\ fraction})^{2}$ & -0.822 & 1.838 & -5.776 \\
+\hline
+\end{tabular}
+\end{table}
+
+Differences are validation minus training coefficients. For each coefficient,
+$z_i=(\beta_{\mathrm{validation},i}-\overline{\beta}_{\mathrm{training}})/s_{\mathrm{training}}$,
+where the training mean and sample SD are calculated across the five folds.
+The tables report the mean of these standardized differences.
+\endgroup

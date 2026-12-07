@@ -1,0 +1,89 @@
+Approximate confidence intervals allowing local spatial dependence
+
+Scope and target
+Both fixed selected models: Tdev six predictors and DPdev four predictors.
+All work is contained in codex_lab/2026-12-05_seed_sensitivity/.
+Target: average five-fold random-CV training R2, adjusted training R2, and
+validation RMAE, conditional on these chosen model specifications and this
+geographic sampling setting. This is not a geographic holdout evaluation.
+
+Method
+Geographic groups defined solely from latitude/longitude via k-means on local
+east/north coordinates in metres. Used 8, 16 and 24 groups as a sensitivity check.
+No grouping was chosen to improve scores; 16 is the middle-sized reference.
+Within each grouping, sample the same number of whole groups with replacement.
+Keep all sites within a sampled group together in the resampling step.
+Refit and rescore both models for each resample. 1,000 resamples per grouping.
+Original random-CV memberships stay fixed for five seeds: 54195, 1, 2, 3, 4.
+Repeated copies of a site always share their original fold: no identical-site
+copies appear in both training and validation within a fold. Neighbouring
+different sites can still occur in opposite sets, as in the original random CV.
+Integer case weights implement whole-group resampling with variable sample size.
+RMAE normalization uses the replicated training sample SD, with n-1 denominator.
+R2 and adjusted R2 remain training metrics; RMAE uses held-out predictions.
+Averages weight the 25 fold scores equally, matching the existing five-fold approach.
+Unscaled transformed predictors give exactly the same predictions as affine min-max
+scaling for these intercept-containing linear models. The point estimates were
+checked against the existing helper-based outputs to numerical tolerance 1e-10.
+The 2.5th and 97.5th bootstrap percentiles give approximate 95% intervals.
+All 3,000 bootstrap resamples produced finite full-rank scores.
+
+16-group results: point estimate [lower, upper]
+Tdev training_R2: 0.4506 [0.2480, 0.6439]
+Tdev training_adjusted_R2: 0.4234 [0.2106, 0.6263]
+Tdev validation_RMAE: 0.6199 [0.5267, 0.8034]
+DPdev training_R2: 0.3633 [0.1854, 0.6219]
+DPdev training_adjusted_R2: 0.3426 [0.1583, 0.6096]
+DPdev validation_RMAE: 0.6150 [0.4986, 0.7632]
+
+Why point estimates differ slightly from the previous report
+This bootstrap uses five fixed CV partitions to keep repeated refitting bounded;
+the earlier seed-only experiment averaged 100 partitions. These are not changes
+to the formulas or data. The two sets of estimates are close.
+
+Plain-language interpretation
+The original dataset supports a range of plausible performance levels, not one
+precise value. Changing which nearby-location groups are represented moves the
+scores substantially more than merely rearranging the same sites into folds.
+For the 16-group reference, Tdev training R2 is about .45 with an interval of
+.25-.64. DPdev training R2 is about .36 with an interval of .19-.62.
+Validation RMAE is about .62 for both, with intervals around .53-.80 and .50-.76.
+RMAE .62 means mean absolute held-out error about .62 times the training response
+SD, not 62 percent error. Lower RMAE is better.
+If this sampling setting and the bootstrap assumptions adequately describe how
+new similar samples arise, intervals constructed this way aim to cover the
+underlying performance in about 95 percent of repeated sampling exercises.
+This is not a 95 percent guarantee for an individual prediction.
+
+Limits on confidence
+These are exploratory approximate spatial-group bootstrap intervals.
+Their nominal 95 percent coverage has not been validated for this dataset.
+They assume groups capture most of the dependence; correlation crossing group
+boundaries or shared day/campaign effects can leave the intervals too narrow.
+No measured spatial correlation range was used to establish independent groups.
+Three grouping sizes test sensitivity, not proof that remaining dependence is absent.
+The 8/16/24-group results are broadly similar, but contain only 8/16/24 spatial units.
+Site selection may be nonrandom; bootstrap cannot repair representativeness.
+Fixed model selection is not repeated, so selection uncertainty is excluded.
+Random-CV prediction can be optimistic for transfer to separate geographic areas.
+These intervals do not establish a significant performance difference between
+models. Overlap of individual intervals is not a test of their paired difference.
+
+Method references
+Lahiri and Zhu (2006), Resampling methods for spatial regression models under a
+class of stochastic designs. Spatial resampling requires assumptions appropriate
+to irregular sites and their sampling design; the simple grouping here is an
+exploratory approximation, not an implementation of their specific method.
+https://projecteuclid.org/journals/annals-of-statistics/volume-34/issue-4/Resampling-methods-for-spatial-regression-models-under-a-class-of/10.1214/009053606000000551.full
+blockCV documentation: spatial dependence range and block separation matter.
+https://search.r-project.org/CRAN/refmans/blockCV/html/cv_spatial.html
+
+Files
+../confidence_intervals.R: reproducible script.
+intervals.csv: all metrics and three groupings.
+bootstrap_draws.csv: resampled metric values.
+spatial_blocks.csv: site memberships for each grouping.
+diagnostics.csv: block sizes and valid replicate counts.
+fixed_cv_seeds.csv: fixed five CV partitions.
+confidence_intervals.png: plot of results and grouping sensitivity.
+session_info.txt: R/package versions.

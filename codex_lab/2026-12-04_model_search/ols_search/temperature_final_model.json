@@ -1,0 +1,45 @@
+{
+  "features": [
+    "NDVI",
+    "NDVI2",
+    "albedo",
+    "sqrt_Bareafrac",
+    "elevation",
+    "sqrt_waterfrac"
+  ],
+  "coefficients": {
+    "Tdiff": {
+      "Intercept": 1.5052189260064077,
+      "NDVI": -2.117600979656543,
+      "NDVI2": 1.6087600799769748,
+      "albedo": -1.1228220238669795,
+      "sqrt_Bareafrac": -0.5013199961927058,
+      "elevation": -0.03269343307917332,
+      "sqrt_waterfrac": -0.7800398369319763
+    },
+    "Tdev": {
+      "Intercept": 1.6790963836836494,
+      "NDVI": -2.4821058572712165,
+      "NDVI2": 2.0495374209230874,
+      "albedo": -2.8183950383037177,
+      "sqrt_Bareafrac": -0.414063302388194,
+      "elevation": -0.031466025116672014,
+      "sqrt_waterfrac": -0.6576304831660565
+    }
+  },
+  "state": [
+    5,
+    1,
+    2,
+    0,
+    1,
+    2,
+    0
+  ],
+  "responses": [
+    "Tdiff",
+    "Tdev"
+  ],
+  "original_selection_rMAE": 0.6304935311973326,
+  "evaluated": 2663
+}

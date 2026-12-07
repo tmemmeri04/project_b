@@ -1,0 +1,66 @@
+﻿[
+    {
+        "Path":  "C:\\Users\\terra\\project_b\\scripts\\00_functions_B.R",
+        "SHA256":  "D5602D876D08C47BC8CB50F26D006B29F6DBE756A11C7C87BBC25547927FD628"
+    },
+    {
+        "Path":  "C:\\Users\\terra\\project_b\\scripts\\01_dataset_creation.R",
+        "SHA256":  "DDD9B7A00628E6D4CB1A22D329B1FB87BF43A9380B3C797233C5258D9597DA97"
+    },
+    {
+        "Path":  "C:\\Users\\terra\\project_b\\scripts\\02_regression_modeling.R",
+        "SHA256":  "86817DCA09B55C203D9335A32FAB8AC97CBABC2AAB19DAF87888F5457C0D7912"
+    },
+    {
+        "Path":  "C:\\Users\\terra\\project_b\\scripts\\04_plots.R",
+        "SHA256":  "8B11C50C00C6C7E5483D68F5DA04C283A4A3639349BEB3412D1C781A41113D38"
+    },
+    {
+        "Path":  "C:\\Users\\terra\\project_b\\scripts\\05_transformation_exploration.R",
+        "SHA256":  "836016CCD5E8D3A024BC4DB8D695AF98DBA7428A2F90899EE528D16E5C5534D9"
+    },
+    {
+        "Path":  "C:\\Users\\terra\\project_b\\scripts\\06_trial_notes.R",
+        "SHA256":  "B328B37B39D7773BC6B84BCC603F8636EDAC11C66A55F39E75EC118333D422BA"
+    },
+    {
+        "Path":  "C:\\Users\\terra\\project_b\\scripts\\99_archive.R",
+        "SHA256":  "AF3A64BCA6BA94AE0F8A97E5952A126F4E8AEA31248FB6E18F01E4DE9A1521F3"
+    },
+    {
+        "Path":  "C:\\Users\\terra\\project_b\\scripts\\initial_workspace.R",
+        "SHA256":  "4227738FAA23BD45CD3B10C92DD58B92012825D35B533ECCB17AB24DCF4540AC"
+    },
+    {
+        "Path":  "C:\\Users\\terra\\project_b\\data\\Data Analysis 8 Regression.pdf",
+        "SHA256":  "1DDC10F4E158FF11A7C254D5A24FBD962AEA1A78A4BB592220C6C650BB37B609"
+    },
+    {
+        "Path":  "C:\\Users\\terra\\project_b\\data\\Manhattan_UHI (1).csv",
+        "SHA256":  "10B454094CE256FDEB5FD97220F22420A6419B12C5F99F6737CA329F2D72E8AB"
+    },
+    {
+        "Path":  "C:\\Users\\terra\\project_b\\data\\Project_enveng264_Fall2026.pdf",
+        "SHA256":  "E255E429612679C770E5BD0ADB4C7887E8AFEE44D17B3B02EE42BBCA19E198D3"
+    },
+    {
+        "Path":  "C:\\Users\\terra\\project_b\\results\\trial_notes.html",
+        "SHA256":  "F0E7AD311E81CC3DD1FABFF20270FBCD54F0E2AC739E926C9E3A95EA4B94AB17"
+    },
+    {
+        "Path":  "C:\\Users\\terra\\project_b\\results\\trial_notes.md",
+        "SHA256":  "186AFFE84FF367B9CDD0E4AE4E832F1E170605F3B120A4F16A78C8457EF77396"
+    },
+    {
+        "Path":  "C:\\Users\\terra\\project_b\\FUNCTION_PROGRESS.md",
+        "SHA256":  "1D3B09406AB53DBECBE2A89B88916AC7156E53B825D90299279461E88DC66F7A"
+    },
+    {
+        "Path":  "C:\\Users\\terra\\project_b\\Project_B.Rproj",
+        "SHA256":  "AA1BB6B4E0ED0325D1E781F5B6EACF7549B809566866ACCF8CA605331D136816"
+    },
+    {
+        "Path":  "C:\\Users\\terra\\project_b\\.gitignore",
+        "SHA256":  "4C762B53A49D56EE14895CE678DB9C11D8C1F4BB27F8B7AD9F883A65ABDCBC53"
+    }
+]

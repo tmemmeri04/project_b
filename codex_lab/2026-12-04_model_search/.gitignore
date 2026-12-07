@@ -1,0 +1,6 @@
+vendor/
+__pycache__/
+*.pkl
+*.rds
+*.log
+snapshot/.Rproj.user/

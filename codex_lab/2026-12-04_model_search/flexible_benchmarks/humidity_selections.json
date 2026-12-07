@@ -1,0 +1,498 @@
+[
+  {
+    "fold": 1,
+    "selection": "Huber",
+    "candidate": 72,
+    "family": "Huber",
+    "view": "raw",
+    "params": {
+      "epsilon": 1.35,
+      "alpha": 0.01
+    }
+  },
+  {
+    "fold": 1,
+    "selection": "SVR",
+    "candidate": 33,
+    "family": "SVR",
+    "view": "raw",
+    "params": {
+      "C": 3,
+      "gamma": 0.03,
+      "epsilon": 0.05
+    }
+  },
+  {
+    "fold": 1,
+    "selection": "boosting",
+    "candidate": 67,
+    "family": "boosting",
+    "view": "raw",
+    "params": {
+      "loss": "squared_error",
+      "max_leaf_nodes": 7,
+      "l2_regularization": 10
+    }
+  },
+  {
+    "fold": 1,
+    "selection": "extra_trees",
+    "candidate": 55,
+    "family": "extra_trees",
+    "view": "raw",
+    "params": {
+      "min_samples_leaf": 3,
+      "max_features": 1.0
+    }
+  },
+  {
+    "fold": 1,
+    "selection": "kernel_ridge",
+    "candidate": 48,
+    "family": "kernel_ridge",
+    "view": "raw",
+    "params": {
+      "alpha": 0.1,
+      "gamma": 0.03
+    }
+  },
+  {
+    "fold": 1,
+    "selection": "median_regression",
+    "candidate": 6,
+    "family": "median_regression",
+    "view": "raw",
+    "params": {
+      "alpha": 0.005
+    }
+  },
+  {
+    "fold": 1,
+    "selection": "random_forest",
+    "candidate": 60,
+    "family": "random_forest",
+    "view": "raw",
+    "params": {
+      "min_samples_leaf": 4,
+      "max_features": 0.8
+    }
+  },
+  {
+    "fold": 1,
+    "selection": "ridge",
+    "candidate": 3,
+    "family": "ridge",
+    "view": "raw",
+    "params": {
+      "alpha": 10
+    }
+  },
+  {
+    "fold": 1,
+    "selection": "flexible_selector",
+    "candidate": 48,
+    "family": "kernel_ridge",
+    "view": "raw",
+    "params": {
+      "alpha": 0.1,
+      "gamma": 0.03
+    }
+  },
+  {
+    "fold": 2,
+    "selection": "Huber",
+    "candidate": 72,
+    "family": "Huber",
+    "view": "raw",
+    "params": {
+      "epsilon": 1.35,
+      "alpha": 0.01
+    }
+  },
+  {
+    "fold": 2,
+    "selection": "SVR",
+    "candidate": 29,
+    "family": "SVR",
+    "view": "raw",
+    "params": {
+      "C": 0.3,
+      "gamma": 0.3,
+      "epsilon": 0.05
+    }
+  },
+  {
+    "fold": 2,
+    "selection": "boosting",
+    "candidate": 65,
+    "family": "boosting",
+    "view": "raw",
+    "params": {
+      "loss": "squared_error",
+      "max_leaf_nodes": 3,
+      "l2_regularization": 10
+    }
+  },
+  {
+    "fold": 2,
+    "selection": "extra_trees",
+    "candidate": 54,
+    "family": "extra_trees",
+    "view": "raw",
+    "params": {
+      "min_samples_leaf": 3,
+      "max_features": 0.8
+    }
+  },
+  {
+    "fold": 2,
+    "selection": "kernel_ridge",
+    "candidate": 51,
+    "family": "kernel_ridge",
+    "view": "raw",
+    "params": {
+      "alpha": 1,
+      "gamma": 0.03
+    }
+  },
+  {
+    "fold": 2,
+    "selection": "median_regression",
+    "candidate": 25,
+    "family": "median_regression",
+    "view": "spline",
+    "params": {
+      "alpha": 0.02
+    }
+  },
+  {
+    "fold": 2,
+    "selection": "random_forest",
+    "candidate": 60,
+    "family": "random_forest",
+    "view": "raw",
+    "params": {
+      "min_samples_leaf": 4,
+      "max_features": 0.8
+    }
+  },
+  {
+    "fold": 2,
+    "selection": "ridge",
+    "candidate": 22,
+    "family": "ridge",
+    "view": "spline",
+    "params": {
+      "alpha": 100
+    }
+  },
+  {
+    "fold": 2,
+    "selection": "flexible_selector",
+    "candidate": 29,
+    "family": "SVR",
+    "view": "raw",
+    "params": {
+      "C": 0.3,
+      "gamma": 0.3,
+      "epsilon": 0.05
+    }
+  },
+  {
+    "fold": 3,
+    "selection": "Huber",
+    "candidate": 72,
+    "family": "Huber",
+    "view": "raw",
+    "params": {
+      "epsilon": 1.35,
+      "alpha": 0.01
+    }
+  },
+  {
+    "fold": 3,
+    "selection": "SVR",
+    "candidate": 30,
+    "family": "SVR",
+    "view": "raw",
+    "params": {
+      "C": 0.3,
+      "gamma": 0.3,
+      "epsilon": 0.15
+    }
+  },
+  {
+    "fold": 3,
+    "selection": "boosting",
+    "candidate": 69,
+    "family": "boosting",
+    "view": "raw",
+    "params": {
+      "loss": "absolute_error",
+      "max_leaf_nodes": 3,
+      "l2_regularization": 10
+    }
+  },
+  {
+    "fold": 3,
+    "selection": "extra_trees",
+    "candidate": 55,
+    "family": "extra_trees",
+    "view": "raw",
+    "params": {
+      "min_samples_leaf": 3,
+      "max_features": 1.0
+    }
+  },
+  {
+    "fold": 3,
+    "selection": "kernel_ridge",
+    "candidate": 52,
+    "family": "kernel_ridge",
+    "view": "raw",
+    "params": {
+      "alpha": 1,
+      "gamma": 0.3
+    }
+  },
+  {
+    "fold": 3,
+    "selection": "median_regression",
+    "candidate": 16,
+    "family": "median_regression",
+    "view": "engineered",
+    "params": {
+      "alpha": 0.02
+    }
+  },
+  {
+    "fold": 3,
+    "selection": "random_forest",
+    "candidate": 60,
+    "family": "random_forest",
+    "view": "raw",
+    "params": {
+      "min_samples_leaf": 4,
+      "max_features": 0.8
+    }
+  },
+  {
+    "fold": 3,
+    "selection": "ridge",
+    "candidate": 22,
+    "family": "ridge",
+    "view": "spline",
+    "params": {
+      "alpha": 100
+    }
+  },
+  {
+    "fold": 3,
+    "selection": "flexible_selector",
+    "candidate": 55,
+    "family": "extra_trees",
+    "view": "raw",
+    "params": {
+      "min_samples_leaf": 3,
+      "max_features": 1.0
+    }
+  },
+  {
+    "fold": 4,
+    "selection": "Huber",
+    "candidate": 72,
+    "family": "Huber",
+    "view": "raw",
+    "params": {
+      "epsilon": 1.35,
+      "alpha": 0.01
+    }
+  },
+  {
+    "fold": 4,
+    "selection": "SVR",
+    "candidate": 33,
+    "family": "SVR",
+    "view": "raw",
+    "params": {
+      "C": 3,
+      "gamma": 0.03,
+      "epsilon": 0.05
+    }
+  },
+  {
+    "fold": 4,
+    "selection": "boosting",
+    "candidate": 70,
+    "family": "boosting",
+    "view": "raw",
+    "params": {
+      "loss": "absolute_error",
+      "max_leaf_nodes": 7,
+      "l2_regularization": 1
+    }
+  },
+  {
+    "fold": 4,
+    "selection": "extra_trees",
+    "candidate": 55,
+    "family": "extra_trees",
+    "view": "raw",
+    "params": {
+      "min_samples_leaf": 3,
+      "max_features": 1.0
+    }
+  },
+  {
+    "fold": 4,
+    "selection": "kernel_ridge",
+    "candidate": 48,
+    "family": "kernel_ridge",
+    "view": "raw",
+    "params": {
+      "alpha": 0.1,
+      "gamma": 0.03
+    }
+  },
+  {
+    "fold": 4,
+    "selection": "median_regression",
+    "candidate": 16,
+    "family": "median_regression",
+    "view": "engineered",
+    "params": {
+      "alpha": 0.02
+    }
+  },
+  {
+    "fold": 4,
+    "selection": "random_forest",
+    "candidate": 60,
+    "family": "random_forest",
+    "view": "raw",
+    "params": {
+      "min_samples_leaf": 4,
+      "max_features": 0.8
+    }
+  },
+  {
+    "fold": 4,
+    "selection": "ridge",
+    "candidate": 21,
+    "family": "ridge",
+    "view": "spline",
+    "params": {
+      "alpha": 10
+    }
+  },
+  {
+    "fold": 4,
+    "selection": "flexible_selector",
+    "candidate": 55,
+    "family": "extra_trees",
+    "view": "raw",
+    "params": {
+      "min_samples_leaf": 3,
+      "max_features": 1.0
+    }
+  },
+  {
+    "fold": 5,
+    "selection": "Huber",
+    "candidate": 72,
+    "family": "Huber",
+    "view": "raw",
+    "params": {
+      "epsilon": 1.35,
+      "alpha": 0.01
+    }
+  },
+  {
+    "fold": 5,
+    "selection": "SVR",
+    "candidate": 34,
+    "family": "SVR",
+    "view": "raw",
+    "params": {
+      "C": 3,
+      "gamma": 0.03,
+      "epsilon": 0.15
+    }
+  },
+  {
+    "fold": 5,
+    "selection": "boosting",
+    "candidate": 70,
+    "family": "boosting",
+    "view": "raw",
+    "params": {
+      "loss": "absolute_error",
+      "max_leaf_nodes": 7,
+      "l2_regularization": 1
+    }
+  },
+  {
+    "fold": 5,
+    "selection": "extra_trees",
+    "candidate": 55,
+    "family": "extra_trees",
+    "view": "raw",
+    "params": {
+      "min_samples_leaf": 3,
+      "max_features": 1.0
+    }
+  },
+  {
+    "fold": 5,
+    "selection": "kernel_ridge",
+    "candidate": 48,
+    "family": "kernel_ridge",
+    "view": "raw",
+    "params": {
+      "alpha": 0.1,
+      "gamma": 0.03
+    }
+  },
+  {
+    "fold": 5,
+    "selection": "median_regression",
+    "candidate": 16,
+    "family": "median_regression",
+    "view": "engineered",
+    "params": {
+      "alpha": 0.02
+    }
+  },
+  {
+    "fold": 5,
+    "selection": "random_forest",
+    "candidate": 60,
+    "family": "random_forest",
+    "view": "raw",
+    "params": {
+      "min_samples_leaf": 4,
+      "max_features": 0.8
+    }
+  },
+  {
+    "fold": 5,
+    "selection": "ridge",
+    "candidate": 12,
+    "family": "ridge",
+    "view": "engineered",
+    "params": {
+      "alpha": 10
+    }
+  },
+  {
+    "fold": 5,
+    "selection": "flexible_selector",
+    "candidate": 48,
+    "family": "kernel_ridge",
+    "view": "raw",
+    "params": {
+      "alpha": 0.1,
+      "gamma": 0.03
+    }
+  }
+]

@@ -1,0 +1,22 @@
+"rhs","gamma","original_rMAE_pair"
+"NDVI + I(NDVI^2) + albedo + sqrt(Bareafrac) + elevation + sqrt(waterfrac)",1,0.630493531197333
+"s(NDVI,k=4) + s(albedo,k=4) + s(Bareafrac,k=4) + s(Bheight,k=4) + s(elevation,k=4) + s(waterfrac,k=4)",1,0.660154832308728
+"s(NDVI,k=4) + s(albedo,k=4) + s(Bareafrac,k=4) + s(elevation,k=4) + s(waterfrac,k=4)",1,0.654828820701835
+"s(NDVI,k=4) + albedo + Bareafrac + Bheight + s(elevation,k=4) + s(waterfrac,k=4)",1,0.662467869294752
+"s(NDVI,k=4) + albedo + s(Bareafrac,k=4) + Bheight + elevation + s(waterfrac,k=4)",1,0.660552904038473
+"s(NDVI,k=5) + s(albedo,k=5) + s(Bareafrac,k=5) + s(Bheight,k=5) + s(elevation,k=5) + s(waterfrac,k=5)",1,0.658055145172636
+"s(NDVI,k=4) + s(waterfrac,k=4) + ti(NDVI,waterfrac,k=c(3,3)) + s(Bareafrac,k=4) + s(elevation,k=4) + albedo + Bheight",1,0.668923643869204
+"NDVI + I(NDVI^2) + albedo + sqrt(Bareafrac) + elevation + sqrt(waterfrac)",1.4,0.630493531197333
+"s(NDVI,k=4) + s(albedo,k=4) + s(Bareafrac,k=4) + s(Bheight,k=4) + s(elevation,k=4) + s(waterfrac,k=4)",1.4,0.661350010810064
+"s(NDVI,k=4) + s(albedo,k=4) + s(Bareafrac,k=4) + s(elevation,k=4) + s(waterfrac,k=4)",1.4,0.658128959811177
+"s(NDVI,k=4) + albedo + Bareafrac + Bheight + s(elevation,k=4) + s(waterfrac,k=4)",1.4,0.66885050484979
+"s(NDVI,k=4) + albedo + s(Bareafrac,k=4) + Bheight + elevation + s(waterfrac,k=4)",1.4,0.663334336727826
+"s(NDVI,k=5) + s(albedo,k=5) + s(Bareafrac,k=5) + s(Bheight,k=5) + s(elevation,k=5) + s(waterfrac,k=5)",1.4,0.660073536995798
+"s(NDVI,k=4) + s(waterfrac,k=4) + ti(NDVI,waterfrac,k=c(3,3)) + s(Bareafrac,k=4) + s(elevation,k=4) + albedo + Bheight",1.4,0.670880562401205
+"NDVI + I(NDVI^2) + albedo + sqrt(Bareafrac) + elevation + sqrt(waterfrac)",2,0.630493531197333
+"s(NDVI,k=4) + s(albedo,k=4) + s(Bareafrac,k=4) + s(Bheight,k=4) + s(elevation,k=4) + s(waterfrac,k=4)",2,0.66950138162106
+"s(NDVI,k=4) + s(albedo,k=4) + s(Bareafrac,k=4) + s(elevation,k=4) + s(waterfrac,k=4)",2,0.666719336677896
+"s(NDVI,k=4) + albedo + Bareafrac + Bheight + s(elevation,k=4) + s(waterfrac,k=4)",2,0.674989739536279
+"s(NDVI,k=4) + albedo + s(Bareafrac,k=4) + Bheight + elevation + s(waterfrac,k=4)",2,0.668425826556913
+"s(NDVI,k=5) + s(albedo,k=5) + s(Bareafrac,k=5) + s(Bheight,k=5) + s(elevation,k=5) + s(waterfrac,k=5)",2,0.668953346186678
+"s(NDVI,k=4) + s(waterfrac,k=4) + ti(NDVI,waterfrac,k=c(3,3)) + s(Bareafrac,k=4) + s(elevation,k=4) + albedo + Bheight",2,0.681444620242861

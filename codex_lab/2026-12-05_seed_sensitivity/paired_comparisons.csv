@@ -1,0 +1,4 @@
+"model_A","model_B","mean_RMAE_A_minus_B","p05","p95","percent_seeds_A_lower_RMAE"
+"Tdev_selected","Tdev_raw",-0.0389081221487585,-0.0518569754342061,-0.0282142381400258,100
+"DPdev_4_predictors","DPdev_raw",-0.0370371954372651,-0.048540519740856,-0.0260635395164148,100
+"DPdev_4_predictors","DPdev_5_predictors",-0.00906084352302127,-0.0192318088829305,-0.0022676098156986,100

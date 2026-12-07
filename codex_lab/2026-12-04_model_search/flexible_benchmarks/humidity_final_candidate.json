@@ -1,0 +1,8 @@
+{
+  "family": "extra_trees",
+  "view": "raw",
+  "params": {
+    "min_samples_leaf": 3,
+    "max_features": 1.0
+  }
+}

@@ -1,0 +1,52 @@
+Fold-seed sensitivity experiment
+
+Design
+100 predetermined seeds (1 through 100), plus reference seed 54195.
+Five folds, 160 observations; each fold uses 128 training and 32 assessment rows.
+Same folds for all five fixed model specifications at each seed.
+Transformations and model specifications match scripts/07_report_figures.R.
+Uses current scripts/00_functions_B.R; min-max scaling learned on training rows only.
+RMAE = held-out MAE divided by training response SD. The reported value is its
+unweighted mean across five folds, matching the existing report.
+R-squared and adjusted R-squared are training metrics, also averaged across folds.
+No seed, formula, predictor, or observation was selected based on these results.
+Reference seed is excluded from all 100-seed distribution summaries.
+
+Selected model results: original; 100-seed mean; 5th to 95th percentile
+Tdev RMAE: 0.62238; 0.62436; 0.60993 to 0.64066.
+Tdev training R2: 0.45164; 0.45058; 0.44806 to 0.45357.
+Tdev training adjusted R2: 0.42444; 0.42334; 0.42069 to 0.42647.
+DPdev four predictors RMAE: 0.61219; 0.61335; 0.60197 to 0.63037.
+DPdev four predictors training R2: 0.36326; 0.36328; 0.36091 to 0.36586.
+DPdev four predictors training adjusted R2: 0.34256; 0.34257; 0.34013 to 0.34524.
+
+Paired comparisons using the same seeds
+Tdev selected minus raw RMAE: mean -0.03891; lower for selected in 100/100 seeds.
+DPdev four predictors minus raw: mean -0.03704; lower in 100/100 seeds.
+DPdev four minus five predictors: mean -0.00906; lower in 100/100 seeds.
+
+Interpretation
+Mean training fit changes little with fold assignment. Validation RMAE varies
+more: the middle 90% spans about 0.031 for Tdev and 0.028 for DPdev.
+The original seed is near the middle of the RMAE distributions: 46th percentile
+for Tdev selected and 50th percentile for DPdev four predictors.
+The preferred specifications are stable against these changes in fold assignment.
+This is a sensitivity analysis conditional on this observed dataset and fixed
+specifications, not an independent assessment after model selection.
+The seeds reuse the same observations. Distribution percentiles are empirical
+split-sensitivity ranges, not confidence intervals or significance tests.
+Random folds do not address spatial dependence or evaluate transfer to new areas.
+The 100/100 comparisons do not establish that a model wins for every possible split.
+A seed's numerical value has no ordered scientific meaning; it chooses a partition.
+
+Files
+run.R: reproducible analysis from project root.
+planned_seeds.csv: predetermined seed list.
+fold_scores.csv: all 2,525 fold/model results.
+seed_means.csv: fold means for each model and seed.
+sensitivity_summary.csv: full distribution summaries including raw baselines.
+paired_comparisons.csv: paired RMAE comparisons.
+assessment_memberships.csv: fold assignment for every row at every seed.
+seed_sensitivity.png: distributions and original-seed reference markers.
+input_hashes.csv and snapshots: input provenance at execution.
+session_info.txt: R and package versions.

@@ -1,0 +1,13 @@
+Report figures, in order, generated with original five-fold seed 54195.
+Selected temperature specification: NDVI, NDVI2, albedo, rootBareafrac, elevation, rootwaterfrac.
+Selected humidity specification (trial 30): NDVI2, rootalbedo, elevation, waterfrac2.
+Raw means untransformed surface predictors; training-based scaling is still applied.
+Figures 1-2: five individual fold scores and their means; adjusted R2 is training fit.
+Figures 3-4 and 6-7: pooled held-out predictions, one per observation.
+Tdev and DPdev are dimensionless averages of standardized daily deviations.
+Figure 5: training residuals, all five folds per response; folds overlap.
+Figure 8: separate training and validation fits, with the same training-fold scaling.
+Figure 9: both residual sets use predictions from the training model.
+Figure 10: seeds 20261205 through 20261224; fixed candidates and paired splits.
+Repeated CV checks sensitivity to splits; it is not independent confirmation on new data.
+These figures supplement the text and tables; captions should explain the findings.

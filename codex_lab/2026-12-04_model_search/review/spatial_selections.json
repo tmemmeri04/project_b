@@ -1,0 +1,71 @@
+[
+  {
+    "fold": 1,
+    "inner_rMAE": 0.5295848013055803,
+    "features": [
+      "NDVI",
+      "NDVI2",
+      "NDVI3",
+      "Bareafrac",
+      "Bareafrac2",
+      "asinh_Bheight",
+      "sqrt_elevation",
+      "waterfrac2",
+      "NDVI__X__Bareafrac"
+    ]
+  },
+  {
+    "fold": 2,
+    "inner_rMAE": 0.5575430306372673,
+    "features": [
+      "NDVI",
+      "NDVI2",
+      "albedo",
+      "Bareafrac",
+      "Bareafrac2",
+      "Bheight",
+      "sqrt_elevation",
+      "asinh10_waterfrac",
+      "NDVI__X__albedo",
+      "albedo__X__Bareafrac"
+    ]
+  },
+  {
+    "fold": 3,
+    "inner_rMAE": 0.5945502235236668,
+    "features": [
+      "albedo",
+      "albedo2",
+      "Bheight",
+      "Bheight2",
+      "elevation",
+      "sqrt_waterfrac",
+      "waterfrac",
+      "albedo__X__sqrt_waterfrac"
+    ]
+  },
+  {
+    "fold": 4,
+    "inner_rMAE": 0.645567243439909,
+    "features": [
+      "log_NDVI",
+      "Bareafrac",
+      "Bareafrac2",
+      "asinh_Bheight",
+      "elevation",
+      "elevation2"
+    ]
+  },
+  {
+    "fold": 5,
+    "inner_rMAE": 0.629274427008403,
+    "features": [
+      "log_NDVI",
+      "albedo",
+      "asinh_Bheight",
+      "elevation",
+      "elevation2",
+      "water_present"
+    ]
+  }
+]

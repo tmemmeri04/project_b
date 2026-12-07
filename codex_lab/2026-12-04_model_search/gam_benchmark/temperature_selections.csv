@@ -1,0 +1,6 @@
+"outer_fold","candidate","rhs","gamma","inner_rMAE"
+1,1,"NDVI + I(NDVI^2) + albedo + sqrt(Bareafrac) + elevation + sqrt(waterfrac)",1,0.6354902688226
+2,1,"NDVI + I(NDVI^2) + albedo + sqrt(Bareafrac) + elevation + sqrt(waterfrac)",1,0.642091031436629
+3,1,"NDVI + I(NDVI^2) + albedo + sqrt(Bareafrac) + elevation + sqrt(waterfrac)",1,0.6400940107461
+4,5,"s(NDVI,k=4) + albedo + s(Bareafrac,k=4) + Bheight + elevation + s(waterfrac,k=4)",1,0.703494283977541
+5,1,"NDVI + I(NDVI^2) + albedo + sqrt(Bareafrac) + elevation + sqrt(waterfrac)",1,0.63403737562787

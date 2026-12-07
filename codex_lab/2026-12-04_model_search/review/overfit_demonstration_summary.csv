@@ -1,0 +1,3 @@
+family,response,mean_rMAE,sd_rMAE,MAE,RMSE,mean_training_adj_R2,sd_training_adj_R2,MAE_reduction_vs_median_pct,pooled_validation_R2,mean_n_parameters
+overfit_demonstration,Tdev,0.8454647336694207,0.1250863265757766,0.32834625,0.42341354090888494,,,-9.099178050330403,-0.1735866231891261,
+overfit_demonstration,Tdiff,0.8138476031955539,0.13672669608926727,0.3494525,0.45048268265827934,,,-6.91627386677629,-0.0809646689843162,
